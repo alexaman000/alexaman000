@@ -83,20 +83,18 @@ My current focus is backend engineering: designing APIs, integrating services, w
 - Data Structures & Algorithms and system design fundamentals
 
 ## GitHub
-
 <div align="center">
 
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=alexaman000&show_icons=true&theme=tokyonight&hide_border=true"
+<img width="48%"
+src="https://github-stats-extended.vercel.app/api?username=alexaman000&show_icons=true&theme=tokyonight&hide_border=true"
 alt="GitHub Stats"/>
 
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexaman000&layout=compact&theme=tokyonight&hide_border=true"
+<img width="48%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=alexaman000&layout=compact&theme=tokyonight&hide_border=true"
 alt="Top Languages"/>
 
-<img src="https://streak-stats.demolab.com?user=alexaman000&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-
 </div>
+
 
 ---
 
