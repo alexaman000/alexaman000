@@ -86,8 +86,13 @@ My current focus is backend engineering: designing APIs, integrating services, w
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alexaman000&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Aman's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexaman000&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=alexaman000&show_icons=true&theme=tokyonight&hide_border=true"
+alt="GitHub Stats"/>
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexaman000&layout=compact&theme=tokyonight&hide_border=true"
+alt="Top Languages"/>
 
 <img src="https://streak-stats.demolab.com?user=alexaman000&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
